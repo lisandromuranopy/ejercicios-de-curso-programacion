@@ -1,0 +1,4 @@
+Dependencias necesarias para el Gestor de Stock de Hardware.
+Tkinter y SQLite3 son librerías estándar incluidas en la instalación base de Python.
+
+python>=3.8
